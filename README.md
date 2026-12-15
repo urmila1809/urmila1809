@@ -7,4 +7,4 @@ I'm moving into data science from a background in fundamental sciences (BS-MS, I
 ## Tools I use
 Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter · Git · Streamlit · sentence-transformers · Ollama
 ## Contact
-LinkedIn:https://www.linkedin.com/in/urmila-2a647b202/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B2o7%2B2CO4Rqyh3%2BTI%2FxHpZA%3D%3D
+LinkedIn:https://www.linkedin.com/in/urmila-2a647b202
